@@ -60,3 +60,151 @@ fastlane/report.xml
 fastlane/Preview.html
 fastlane/screenshots/**/*.png
 fastlane/test_output
+
+############################
+# Xcode / macOS
+############################
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+._*
+
+# Xcode user-specific settings
+xcuserdata/
+*.xcuserstate
+*.xcuserdatad
+*.moved-aside
+*.xccheckout
+*.xcscmblueprint
+
+# Xcode build output
+build/
+DerivedData/
+*.hmap
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# Swift Package Manager (if used)
+.build/
+Packages/
+Package.resolved
+*.xcodeproj/project.xcworkspace/xcshareddata/swiftpm/
+
+# CocoaPods (if used)
+Pods/
+# Keep Podfile/Podfile.lock tracked if you use CocoaPods
+# Podfile.lock
+
+# Carthage (if used)
+Carthage/Build/
+
+# Accidental workspace/user files
+*.swp
+*.swo
+
+############################
+# Fastlane (if used)
+############################
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots/**/*.png
+fastlane/test_output/
+fastlane/*.log
+
+############################
+# Logs / Temp
+############################
+*.log
+tmp/
+temp/
+
+############################
+# Secrets / Keys / Config
+############################
+# Never commit keys, certs, profiles, env files
+*.pem
+*.p12
+*.pfx
+*.cer
+*.mobileprovision
+*.env
+.env.*
+*.secret
+Secrets/
+secrets/
+keys/
+Keychain/
+AuthKeys/
+*.authkey
+
+# Firebase / Google service configs (only if you use them)
+GoogleService-Info.plist
+
+############################
+# Crash / Diagnostics
+############################
+*.crash
+*.ips
+*.diag
+*.trace
+
+############################
+# Tests artifacts
+############################
+*.gcda
+*.gcno
+
+############################
+# Optional: Keep ONLY shared Xcode settings
+############################
+# NOTE:
+# - It's OK to commit project.pbxproj and .xcworkspace contents (except user stuff).
+# - If you use a workspace, do NOT ignore the whole .xcworkspace or builds may break for others.
+#
+# If you want to be strict, you can ignore:
+# *.xcworkspace
+# but then you should create it via tooling or commit it intentionally.
+
+############################
+# OPTIONAL (Strong): Commercial asset protection for public repos
+# Turn ON if you will inject real assets later via private storage.
+############################
+
+# 1) Ignore large source art files
+*.psd
+*.psb
+*.ai
+*.ase
+*.aseprite
+*.kra
+*.blend
+*.afdesign
+*.afphoto
+*.sketch
+
+# 2) Ignore raw audio sources
+*.wav
+*.aif
+*.aiff
+
+# 3) Ignore all exported binaries (DANGEROUS):
+#    If you enable the following, the repo won't include images/audio needed to run.
+#    Recommended approach: keep placeholder assets tracked and store real assets elsewhere.
+#
+# Uncomment ONLY if you have a placeholder system & build-time asset injection.
+# *.png
+# *.jpg
+# *.jpeg
+# *.webp
+# *.mp3
+# *.m4a
+# *.ogg
+
+# 4) Ignore a dedicated private asset folder
+PrivateAssets/
+RealAssets/
+PaidAssets/
