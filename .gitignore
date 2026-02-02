@@ -211,3 +211,4 @@ PaidAssets/
 
 # 5) Ignore documentation plans
 plan/**/*.md
+plan/**/*.yaml
