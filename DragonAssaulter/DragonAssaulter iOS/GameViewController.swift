@@ -10,19 +10,18 @@ import SpriteKit
 import GameplayKit
 
 class GameViewController: UIViewController {
+    private var coordinator: GameCoordinator?
 
     override func viewDidLoad() {
         super.viewDidLoad()
-        
-        let scene = GameScene.newGameScene()
 
-        // Present the scene
-        let skView = self.view as! SKView
-        skView.presentScene(scene)
-        
+        guard let skView = self.view as? SKView else { return }
         skView.ignoresSiblingOrder = true
         skView.showsFPS = true
         skView.showsNodeCount = true
+
+        coordinator = GameCoordinator(view: skView)
+        coordinator?.start()
     }
 
     override var supportedInterfaceOrientations: UIInterfaceOrientationMask {
